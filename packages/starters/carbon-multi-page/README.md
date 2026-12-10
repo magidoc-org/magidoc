@@ -2,7 +2,7 @@
 
 This is a Magidoc Starter-Project for a GraphQL static documentation website built with [Svelte-Kit](https://kit.svelte.dev/) and IBM's [Carbon Design](https://carbondesignsystem.com/).
 
-Svelte-Kit is the equivalent in Svelte of [NextJS](https://nextjs.org/) for React, which gives you file-system based routing in your application. If you are not familiar with Svelte yet, make sure you check out their amazing [tutorials by examples](https://svelte.dev/tutorial/basics).
+Svelte-Kit is the equivalent in Svelte of [NextJS](https://nextjs.org/) for React, which gives you file-system based routing in your application. If you are not familiar with Svelte yet, make sure you check out their amazing [tutorials by examples](https://svelte.dev/tutorial/svelte/welcome-to-svelte).
 
 The implementation of Carbon-Design used is provided by [Svelte-Carbon](https://github.com/carbon-design-system/carbon-components-svelte). Make sure you check out their documentation as well when working with components.
 
