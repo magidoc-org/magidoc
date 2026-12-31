@@ -12,7 +12,7 @@ export let renderers: Renderers
   <thead>
     <tr>
       {#each token.header as item}
-        <th scope="col">
+        <th scope="col" align={item.align}>
           <MarkdownTokens tokens={item.tokens} {options} {renderers} />
         </th>
       {/each}
@@ -22,7 +22,7 @@ export let renderers: Renderers
     {#each token.rows as row}
       <tr>
         {#each row as col}
-          <td>
+          <td align={col.align}>
             <MarkdownTokens tokens={col.tokens} {options} {renderers} />
           </td>
         {/each}
