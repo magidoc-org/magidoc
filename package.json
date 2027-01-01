@@ -17,6 +17,7 @@
     "build:docs": "pnpm -r --filter '@magidoc/docs' build",
     "test": "run-s test:*",
     "test:lint": "biome check",
+    "test:starters": "node --test packages/starters/directives.test.mjs",
     "test:unit": "pnpm -r run test",
     "fix": "run-p fix:*",
     "fix:lint": "biome format --write",

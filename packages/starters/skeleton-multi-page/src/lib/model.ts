@@ -224,7 +224,7 @@ function createDirectiveWebsiteContent(): PageTree | null {
     title: 'Directives',
     children: allowed.map((directive) => ({
       type: 'page',
-      title: directive.name,
+      title: `@${directive.name}`,
       href: urlUtils.joinUrlPaths(getSiteRoot(), 'directives', directive.name),
       section: 'Directives',
     })),

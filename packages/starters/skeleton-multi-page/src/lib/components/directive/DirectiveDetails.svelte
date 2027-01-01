@@ -13,7 +13,7 @@ $: allowedArgs = getAllowedArgumentsByDirective(directive)
 
 <section>
   <AnchorHeader id={'title'} depth={1}>
-    {directive.name}
+    @{directive.name}
   </AnchorHeader>
 
   <AppMarkdown source={directive.description} />
