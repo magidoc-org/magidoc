@@ -7,7 +7,7 @@ export let data: PageData
 </script>
 
 <svelte:head>
-  <title>Directive - {data.directive.name}</title>
+  <title>Directive - {data.page.title}</title>
 </svelte:head>
 
 <DirectiveDetails directive={data.directive} />
